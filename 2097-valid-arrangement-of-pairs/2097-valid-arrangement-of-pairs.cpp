@@ -1,8 +1,7 @@
 class Solution {
 public:
     void dfs(int u,vector<vector<int>>&adj,vector<int>&res){
-        int s=adj[u].size();
-        for(int i=s-1;i>=0;i--){
+        while(!adj[u].empty()){
             int v=adj[u].back();
             adj[u].pop_back();
             dfs(v,adj,res);
@@ -55,7 +54,7 @@ public:
 
         //now just do a dfs and keep removing visited edges
         vector<int>ep;ep.reserve(n);
-        dfs_iter(start_id,adj,ep);
+        dfs(start_id,adj,ep);
         reverse(ep.begin(),ep.end());
 
         vector<vector<int>>res; res.reserve(m+1);
