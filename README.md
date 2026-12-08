@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/sarthak-panda/Leetcode/tree/main/C++/Easy/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/panda-sarthak/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2218-maximum-value-of-k-coins-from-piles](https://github.com/panda-sarthak/Leetcode/tree/master/2218-maximum-value-of-k-coins-from-piles) |
+| [2256-minimum-average-difference](https://github.com/sarthak-panda/Leetcode/tree/main/C++/Medium/2256-minimum-average-difference/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/panda-sarthak/Leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2454-next-greater-element-iv](https://github.com/sarthak-panda/Leetcode/tree/main/C++/Hard/2454-next-greater-element-iv/) | Hard |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/sarthak-panda/Leetcode/tree/main/C++/Medium/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
@@ -155,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1589-maximum-sum-obtained-of-any-permutation](https://github.com/sarthak-panda/Leetcode/tree/main/C++/Medium/1589-maximum-sum-obtained-of-any-permutation/) | Medium |
 | [1854-maximum-population-year](https://github.com/sarthak-panda/Leetcode/tree/main/C++/Easy/1854-maximum-population-year/) | Easy |
 | [2218-maximum-value-of-k-coins-from-piles](https://github.com/panda-sarthak/Leetcode/tree/master/2218-maximum-value-of-k-coins-from-piles) |
+| [2256-minimum-average-difference](https://github.com/sarthak-panda/Leetcode/tree/main/C++/Medium/2256-minimum-average-difference/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/sarthak-panda/Leetcode/tree/main/C++/Easy/3364-minimum-positive-sum-subarray/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
