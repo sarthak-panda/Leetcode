@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sarthak-panda/Leetcode/tree/main/Python3/Hard/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sarthak-panda/Leetcode/tree/main/C++/Easy/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/panda-sarthak/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/sarthak-panda/Leetcode/tree/main/Python3/Medium/2104-sum-of-subarray-ranges/) | Medium |
 | [2218-maximum-value-of-k-coins-from-piles](https://github.com/panda-sarthak/Leetcode/tree/master/2218-maximum-value-of-k-coins-from-piles) |
 | [2256-minimum-average-difference](https://github.com/sarthak-panda/Leetcode/tree/main/C++/Medium/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/sarthak-panda/Leetcode/tree/main/C++/Medium/2295-replace-elements-in-an-array/) | Medium |
@@ -689,12 +690,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/sarthak-panda/Leetcode/tree/main/C++/Hard/0042-trapping-rain-water/) | Hard |
+| [2104-sum-of-subarray-ranges](https://github.com/sarthak-panda/Leetcode/tree/main/Python3/Medium/2104-sum-of-subarray-ranges/) | Medium |
 | [2454-next-greater-element-iv](https://github.com/sarthak-panda/Leetcode/tree/main/C++/Hard/2454-next-greater-element-iv/) | Hard |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/sarthak-panda/Leetcode/tree/main/C++/Hard/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/sarthak-panda/Leetcode/tree/main/C++/Hard/0042-trapping-rain-water/) | Hard |
+| [2104-sum-of-subarray-ranges](https://github.com/sarthak-panda/Leetcode/tree/main/Python3/Medium/2104-sum-of-subarray-ranges/) | Medium |
 | [2454-next-greater-element-iv](https://github.com/sarthak-panda/Leetcode/tree/main/C++/Hard/2454-next-greater-element-iv/) | Hard |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/sarthak-panda/Leetcode/tree/main/C++/Hard/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 ## Queue
